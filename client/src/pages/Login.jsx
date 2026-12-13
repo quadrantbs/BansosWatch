@@ -98,6 +98,7 @@ function Login() {
               </button>
             </div>
           </form>
+          <a href="/demo.html" className="btn btn-outline w-full mt-4">Explore a sample dashboard →</a>
           <div className="text-center mt-5">
             Don&apos;t have an account?{" "}
             <Link to={"/auth/register"} className="link">

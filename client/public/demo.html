@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Report review · Bansos Watch demo</title>
+    <link rel="stylesheet" href="demo.css" />
+    <script defer src="demo.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong
+          ><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <rect width="34" height="34" rx="10" fill="#3269ee" />
+            <path d="M5 17q12-17 24 0Q17 34 5 17Z" fill="white" />
+            <circle cx="17" cy="17" r="5" fill="#2350ba" /></svg
+          >Bansos Watch</strong
+        ><a href="/auth/login">Sign in ↗</a>
+      </div>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <small>DEMO WORKSPACE</small>
+          <h1>Report review</h1>
+          <p>Practice reviewing fictional cases. Decisions stay in this tab until you reload.</p>
+        </div>
+        <button id="reset">↻ &nbsp; Reset demo</button>
+      </div>
+      <nav aria-label="Filter by status"></nav>
+      <div class="columns">
+        <section>
+          <div class="heading">
+            <h2>Review queue</h2>
+            <span id="total"></span>
+          </div>
+          <div id="queue"></div>
+        </section>
+        <section id="detail">
+          <div class="heading"><small id="ref"></small><span id="state"></span></div>
+          <h2 id="subject"></h2>
+          <p id="meta"></p>
+          <div class="summary">
+            <b>Report summary</b>
+            <p id="summary"></p>
+          </div>
+          <form>
+            <label for="reason">Reason if rejecting</label
+            ><textarea
+              maxlength="300"
+              id="reason"
+              rows="3"
+              placeholder="What needs clarification?"
+            ></textarea>
+            <div class="actions">
+              <button type="submit">Reject</button
+              ><button type="button" id="verify">✓ &nbsp; Verify report</button>
+            </div>
+          </form>
+          <p id="decision"></p>
+        </section>
+      </div>
+      <p role="status"></p>
+    </main>
+  </body>
+</html>

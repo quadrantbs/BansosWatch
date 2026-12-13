@@ -2,6 +2,14 @@
 
 Bansos Watch brings social assistance reports into one place. Users can submit a report and browse the report list. Administrators have separate dashboard and verification views.
 
+## Try the review queue
+
+Open [client/public/demo.html](client/public/demo.html) in a browser or choose **Explore a sample dashboard** on the login page. Filter by status, review a case, then verify it or record a reason for rejection. The counts reflect your decisions. **Reset demo** restores the fictional reports.
+
+![Review queue showing fictional social assistance reports](docs/preview.jpg)
+
+The demo uses in-memory records and requires no server, login, or API keys. It never accesses the real report queue. Reloading discards decisions.
+
 ## Project layout
 
 | Area | Entry point | Responsibilities |
